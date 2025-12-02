@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cubiques — Bac Pro MELEC 2026 (version facile)</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <style>
+        body {font-family:Arial,sans-serif; background:#f8fdff; margin:0; padding:15px;}
+        .container {max-width:1000px; margin:auto; background:white; padding:25px; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,0.2);}
+        h1 {text-align:center; color:#d81b60; font-size:2.8em; margin:10px;}
+        h2 {background:#3949ab; color:white; padding:15px; border-radius:15px; text-align:center; font-size:1.8em; margin:50px 0 20px 0;}
+        .exo {background:#e3f2fd; padding:25px; border-left:12px solid #1976d2; border-radius:15px; margin:30px 0; line-height:1.8;}
+        .correction {background:#e8f5e8; padding:20px; border-radius:12px; margin-top:15px; display:none;}
+        button {background:#43a047; color:white; border:none; padding:12px 25px; font-size:1.2em; border-radius:30px; cursor:pointer;}
+        button:hover {background:#2e7d32;}
+        .desmos {height:480px; border:8px solid #ff5722; border-radius:20px; margin:40px 0;}
+        table {width:100%; border-collapse:collapse; margin:20px 0; font-size:1.2em;}
+        th, td {border:2px solid #333; padding:12px; text-align:center;}
+        th {background:#1a237e; color:white;}
+        .plus {background:#c8e6c9;}
+        .moins {background:#ffcdd2;}
+        .zero {background:#fff59d; font-weight:bold;}
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>CUBIQUES — BAC PRO 2026</h1>
+<p style="text-align:center; font-size:1.8em; color:#1565c0;">
+    Version FACILE — 8 exercices progressifs<br>
+    <strong>Desmos marche à 100 % + corrections cachées</strong>
+</p>
+
+<h2>Exercice 1 — Pour commencer tranquillement (4 points)</h2>
+<div class="exo">
+    \( f(x) = x^3 - 6x^2 + 11x - 6 \)<br><br>
+    1. Calculer \( f'(x) \).<br>
+    2. Résoudre \( f'(x) = 0 \).<br>
+    3. Dresser le tableau de variation.<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir la correction</button>
+    <div class="correction">
+        \( f'(x) = 3x^2 - 12x + 9 = 3(x-1)(x-3) \)<br><br>
+        <table>
+            <tr><th>x</th><th>−∞</th><th>1</th><th>3</th><th>+∞</th></tr>
+            <tr><td>f'(x)</td><td class="plus">+</td><td>0</td><td class="moins">−</td><td class="plus">+</td></tr>
+            <tr><td>f(x)</td><td>↑</td><td>max f(1)=4</td><td>min f(3)=−2</td><td>↑</td></tr>
+        </table>
+    </div>
+</div>
+<div class="desmos" id="exo1"></div>
+
+<h2>Exercice 2 (4 points)</h2>
+<div class="exo">
+    \( g(x) = -x^3 + 6x^2 - 12x + 8 \)<br><br>
+    Tableau de variation ? Extremums ?<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">
+        \( g'(x) = -3(x-2)^2 \) → seul point critique x=2 (minimum)<br>
+        Courbe descend puis remonte → <strong>toujours 1 solution</strong> quelque soit k
+    </div>
+</div>
+<div class="desmos" id="exo2"></div>
+
+<h2>Exercice 3 (5 points)</h2>
+<div class="exo">
+    \( h(x) = x^3 - 3x \)<br><br>
+    Combien de solutions pour :<br>
+    • h(x)=0 ? &nbsp; • h(x)=2 ? &nbsp; • h(x)=-3 ?<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">
+        max en x=−1 → h=2 &nbsp; &nbsp; min en x=1 → h=−2<br>
+        → 0 : 3 solutions &nbsp; | &nbsp; 2 : 1 solution &nbsp; | &nbsp; −3 : 1 solution
+    </div>
+</div>
+<div class="desmos" id="exo3"></div>
+
+<h2>Exercice 4 (4 points)</h2>
+<div class="exo">
+    \( p(x) = x^3 + 7 \)<br>
+    Montrer qu’il y a toujours exactement une solution quelque soit k.<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">\( p'(x)=3x^2 \geq 0 \) → strictement croissante → toujours 1 solution</div>
+</div>
+<div class="desmos" id="exo4"></div>
+
+<h2>Exercice 5 (5 points)</h2>
+<div class="exo">
+    \( f(x) = x^3 - 6x^2 + 9x - 2 \)<br>
+    Même questions que l’exercice 1 (c’est le même type que le bac blanc 2025)<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">
+        \( f'(x)=3(x-1)(x-3) \)<br>
+        max f(1)=4 &nbsp; min f(3)=−11 → courbe fait un « dos d’âne »
+    </div>
+</div>
+<div class="desmos" id="exo5"></div>
+
+<h2>Exercice 6 (4 points) — Situation pro facile</h2>
+<div class="exo">
+    Une entreprise a un coût \( C(x) = x^3 - 15x^2 + 60x + 100 \) (en centaines d’euros).<br>
+    Pour quelle production le coût est-il minimal ?<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">\( C'(x)=3(x-5)(x-10) \) → minimum en x=10 (2000 unités)</div>
+</div>
+<div class="desmos" id="exo6"></div>
+
+<h2>Exercice 7 (3 points) — Reconnaissance rapide</h2>
+<div class="exo">
+    Cocher les fonctions qui ont toujours une seule solution :<br>
+    ☐ \( x^3-5 \) &nbsp; ☐ \( x^3-6x \) &nbsp; ☐ \( -x^3+2 \) &nbsp; ☐ \( x^3+10x^2+2 \)<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">\( x^3-5 \) et \( -x^3+2 \) (pas de bosse)</div>
+</div>
+
+<h2>Exercice 8 (5 points) — Le plus dur (mais avec aide)</h2>
+<div class="exo">
+    \( f(x)=x^3-9x^2+23x-15 \)<br>
+    On te donne \( f(1)=0 \) et \( f(5)=0 \).<br>
+    Combien de solutions pour f(x)=10 ? pour f(x)=−5 ?<br><br>
+    <button onclick="this.nextElementSibling.style.display='block';this.style.display='none'">Voir</button>
+    <div class="correction">
+        Deux points où la courbe touche l’axe → max et min à y=0<br>
+        10 > 0 → 1 solution &nbsp; &nbsp; −5 < 0 → 3 solutions
+    </div>
+</div>
+<div class="desmos" id="exo8"></div>
+
+<p style="text-align:center; font-size:3em; color:#e91e63; margin:80px 0;">
+    Vous êtes prêts pour le bac !
+</p>
+
+</div>
+
+<!-- DESMOS (version qui marche à tous les coups) -->
+<script src="https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"></script>
+<script>
+    function createGraph(id, expr, lines = []) {
+        const elt = document.getElementById(id);
+        const calc = Desmos.GraphingCalculator(elt, {expressionsCollapsed: true});
+        calc.setExpression({latex: 'y = ' + expr, color: '#c41e3a'});
+        lines.forEach(l => calc.setExpression({latex: 'y = ' + l, color: '#2e7d32', lineStyle: Desmos.Styles.DASHED}));
+    }
+
+    createGraph('exo1', 'x^3-6x^2+11x-6', ['0']);
+    createGraph('exo2', '-x^3+6x^2-12x+8', ['0']);
+    createGraph('exo3', 'x^3-3x', ['0','2','-3']);
+    createGraph('exo4', 'x^3+7', ['10']);
+    createGraph('exo5', 'x^3-6x^2+9x-2', ['0']);
+    createGraph('exo6', 'x^3-15x^2+60x+100');
+    createGraph('exo8', 'x^3-9x^2+23x-15', ['10','-5']);
+</script>
+</body>
+</html>
